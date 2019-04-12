@@ -1,0 +1,1 @@
+Copyleft 2019 (read the license), Crucial Comércio Eletrônico Ltda, Brazil.
