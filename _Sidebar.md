@@ -1,3 +1,3 @@
 # Features
-* Product types
+* [Product types](Product-Types)
 * Product taxonomies
