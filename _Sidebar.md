@@ -1,3 +1,3 @@
 # Features
-* Product types management
-* Product taxonomies management
+* Product types
+* Product taxonomies
