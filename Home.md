@@ -1,10 +1,27 @@
 # Welcome to CRX-Catalog Wiki
-This is the place where we lay out the roadmap of our software project, show the current status, and document it better, together.
+This is the place where we lay out the roadmap of our platform software project, show the current status, and document it better, together.
 
 ***
 
-## What is CRX-Catalog?
+## What is the CRX-Catalog Platform?
 
-CRX-Catalog is an open source software (please [read the license](LICENSE)) used for managing and classifying large amounts of brands, products, images, keeping track of individual product's life cycle.
+CRX-Catalog is a platform used for managing and classifying large amounts of brands, products, images, while being able to keep track of individual product's life cycle.
+
+The front-end for the CRX-Catalog is an open source software (please [read the license](LICENSE)) and it's [source code is available in Github](https://github.com/crx-master/CRX-Catalog). 
 
 Very handy for e-commerce projects, it leverages at least 10 years of experience from the original software designers.
+
+## Technology
+
+Current architecture leverages CRUCIAL.com.br e-commerce company back-end software, focusing on the front-end user experience. All back-end features are mocked-up for decoupling and easy testing, so the project can be adapted to use another complete different back-end.
+
+## Main features
+
+* Product Types and Taxonomy management;
+* Brands management;
+* Products management;
+* Advanced product attributes management;
+* Products images management;
+* Product comparison and review engine;
+* Shopping guide, with a platform to map local and e-commerce retailers;
+* Simple REST API interface to allow easy integration to other platforms.
