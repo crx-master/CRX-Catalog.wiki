@@ -8,7 +8,7 @@ CRX-Catalog Platform Wiki is the place where we lay out the roadmap of our platf
 
 CRX-Catalog is a platform used for publishing, managing, classifying and consuming large amounts of product specifications and images, while being able to keep track of an individual product's life cycle in a specific market.
 
-The front-end for the CRX-Catalog is an open source software (please [read the license](LICENSE)) and it's [source code is available in Github](https://github.com/crx-master/CRX-Catalog). 
+The front-end for the CRX-Catalog is an open source software (please [read the license](LICENSE)) and its source code is [available at our Github repository](https://github.com/crx-master/CRX-Catalog). 
 
 Very handy for e-commerce projects, it leverages at least 10 years of experience from the original software designers.
 
