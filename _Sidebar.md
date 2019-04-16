@@ -1,8 +1,9 @@
 # Docs
 ## Features
 * [Products](Products)
-* [Product Images](Product-Images)
 * [Product Attributes](Product-Attributes)
+* [Product Name Generator](Product-Name-Generator)
+* [Product Images](Product-Images)
 * [Product Relationships](Product-Relatonships)
 * [Product Taxonomies](Product-Taxonomies)
 * [Product Types](Product-Types)
