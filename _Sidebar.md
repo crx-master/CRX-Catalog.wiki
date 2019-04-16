@@ -1,7 +1,7 @@
 # Docs
 ## Features
 * [Products](Products)
-* [Product attributes](Product-Attributes)
-* [Product types](Product-Types)
-* [Product taxonomies](Product-Taxonomies)
+* [Product Attributes](Product-Attributes)
+* [Product Types](Product-Types)
+* [Product Taxonomies](Product-Taxonomies)
 * [Brands](Brands)
