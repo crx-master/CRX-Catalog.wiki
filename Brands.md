@@ -1,4 +1,4 @@
-# Brands management
+# Brands
 * Brand owner (manufacturer)
 * Warranty policies (reference https://newegg.com)
 	* Description
