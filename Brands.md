@@ -1,6 +1,6 @@
 # Brands management
 * Brand owner (manufacturer)
-* Warranty policies (assess https://newegg.com)
+* Warranty policies (reference https://newegg.com)
 	* Description
 	* Type
 	* Expiration
