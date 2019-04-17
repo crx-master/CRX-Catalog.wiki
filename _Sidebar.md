@@ -5,7 +5,7 @@
 * [Product Attributes](Product-Attributes)
 * [Product Name Generator](Product-Name-Generator)
 * [Product Images](Product-Images)
-* [Product Relationships](Product-Relatonships)
+* [Product Relationships](Product-Relationships)
 * [Product Types](Product-Types)
 * [Brands](Brands)
 * [Product Classes](Product-Classes)
