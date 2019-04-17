@@ -26,7 +26,7 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 * Zero or more [**classes**](Product-Classes) relationships
 * Zero or more [**relationships with other products**](Product-Relationships)
 ## Features
-* Audit trail
+* [Audit trail](https://github.com/crx-master/CRX-Catalog/wiki/Backend-Features#audit-trail)
 * Function to make a product copy (bring all attributes and ask first for unique values like GTIN and MPN)
 * Disable a product (no deletion, set a disable date/time)
 * [Product name/description generator](Product-Name-Generator) Use templates and product attributes to automatically generate product name and descriptions for integration with other systems.
