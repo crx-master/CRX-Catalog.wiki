@@ -8,7 +8,7 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 	* Also, it can be represented by a case insensitive, up 7 chars long, easy to type string 
 * A [**type**](Product_Types) relationship (mandatory)
 * A [**trademark**](Brands) relationship (mandatory, "no brand/generic" if is the case)
-* Made in [country](Countries) (optional)
+* Made in [**country**](Countries) (optional)
 * One or more **product variants**
 	* All products have at least **one variant**
 	* Market(Markets) relationship 
