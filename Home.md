@@ -3,16 +3,24 @@
 This is the CRX-Catalog Platform _Wiki_. This is the place where we lay out the project roadmap, show the current status, and document it better, together.
 
 ***
-## CRX-Catalog Platform Mission
 
+## CRX-Catalog Platform mission
 
-## What is the CRX-Catalog Platform?
+To organize products data from markets around the world and make it universally accessible and useful.
 
-CRX-Catalog is a platform used for publishing, managing, classifying and consuming large amounts of product specifications and images, while being able to keep track of an individual product's life cycle in a specific market.
+## How do we pretend to fulfill our mission?
 
-The front-end for the CRX-Catalog is an open source software (please [read the license](LICENSE)) and its source code is [available at our Github repository](https://github.com/crx-master/CRX-Catalog). 
+We are building CRX-Catalog as a new product data platform from scratch.
 
-Very handy for e-commerce projects, it leverages at least 10 years of experience from the original software designers.
+The platform will be propelled by 11 years of e-commerce experience from the initial designers, but developers from all over the world are welcome to join us to help us design and implement the ever improving platform features.
+
+CRX-Catalog is a platform used for publishing, managing, classifying and consuming large amounts of product specifications and images, while being able to keep track of an individual product's life cycle in a specific market, to compare products, to understand products relationships between them, brands, local and Internet retailers, international classifications, and consumers.
+
+All very handy for e-commerce and other projects alike.
+
+The front-end for the CRX-Catalog is an open source software and its source code is [available at our Github repository](https://github.com/crx-master/CRX-Catalog). Basically you can make new projects based on CRX-Catalog, but you have to open source it too. Please, [read our license](LICENSE).
+
+If you fix a bug or make some new cool feature, be welcome to make pull requests to the main repository.
 
 ## Technology
 
