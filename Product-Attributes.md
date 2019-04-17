@@ -1,4 +1,3 @@
-# Product Attributes
 * Attributes groups
 * Attributes per Product type management
 * Attribute inheritance between products
