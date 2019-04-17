@@ -1,6 +1,4 @@
-#Products 
-
-The CRX-Catalog is composed by products. A product can be a good and/or service that are available for retail sale.
+The CRX-Catalog is composed by products. A product can be a good or a service that is available for retail sale in specific markets.
 
 ## Common attributes
 * Unique CRX-Catalog **ID** 
@@ -8,7 +6,6 @@ The CRX-Catalog is composed by products. A product can be a good and/or service 
 	* Not editable
 	* ID is a 32-bit unsigned integer, ranging from 0 to 4,294,967,295
 	* Also, it can be represented by an up 7 chars long, easy to type string 
-Same unique ID, but represented as an up to 7 chars string
 * A [**type**](Product_Types) relationship (mandatory)
 * A [**brand**](Brands) relationship (mandatory, "no brand/generic" if is the case)
 * One or more **product variants**
