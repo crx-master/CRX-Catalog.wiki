@@ -1,5 +1,5 @@
 # Docs
-## [Home](Home)
+## [CRX-Catalog](Home)
 ## Features
 * [Products](Products)
 * [Product Attributes](Product-Attributes)
