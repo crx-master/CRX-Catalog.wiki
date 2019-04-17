@@ -10,4 +10,4 @@
 * [Brands](Brands)
 * [Product Classes](Product-Classes)
 * [Internet Retailers Price Grabber](Internet-Retailers-Price-Grabber)
-* [Back-end](Backend-Features)
+* [Back-end Features](Backend-Features)
