@@ -2,8 +2,8 @@ The CRX-Catalog is composed by products. A product can be a good and/or service 
 
 ## Common attributes
 * A unique ID (long integer)
-* A [**Type**](Product_Types) relationship (mandatory)
-* A [**Brand**](Brands) (mandatory, "no brand/generic" if is the case)
+* A [**type**](Product_Types) relationship (mandatory)
+* A [**brand**](Brands) relationship (mandatory, "no brand/generic" if is the case)
 * One or more **product variants**
 	* All products have at least **one variant**
 	* **MSRP** (Manufacturer's Suggested Retail Price) 
