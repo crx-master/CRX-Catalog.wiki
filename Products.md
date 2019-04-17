@@ -13,7 +13,7 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 * A **description** text (optional)
 * One or more **product variants**
 	* All products have at least **one variant**
-	* Market(Markets) relationship 
+	* A [**market**](Markets) relationship 
 	* **MSRP** (Manufacturer's Suggested Retail Price)
  	* GS1 **GTIN** (Global Trade Item Number)
 	* **MPN** (Manufacturer Part Number)
