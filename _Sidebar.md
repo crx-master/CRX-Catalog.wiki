@@ -3,7 +3,7 @@
 ## Features
 * [Products](Products)
 * [Product Attributes](Product-Attributes)
-* [Product Name Generator](Product-Name-Generator)
+* [Product Title Generator](Product-Title-Generator)
 * [Product Images](Product-Images)
 * [Product Relationships](Product-Relationships)
 * [Product Types](Product-Types)
