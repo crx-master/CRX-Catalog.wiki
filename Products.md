@@ -5,13 +5,14 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 	* Randomically generated
 	* Not editable
 	* ID is a 32-bit unsigned integer, ranging from 0 to 4,294,967,295
-	* Also, it can be represented by an up 7 chars long, easy to type string 
+	* Also, it can be represented by a case insensitive, up 7 chars long, easy to type string 
 * A [**type**](Product_Types) relationship (mandatory)
 * A [**brand**](Brands) relationship (mandatory, "no brand/generic" if is the case)
 * One or more **product variants**
 	* All products have at least **one variant**
-	* **MSRP** (Manufacturer's Suggested Retail Price) 
-	* GS1 **GTIN** (Global Trade Item Number)
+	* Market(Markets) relationship 
+	* **MSRP** (Manufacturer's Suggested Retail Price)
+ 	* GS1 **GTIN** (Global Trade Item Number)
 	* **MPN** (Manufacturer Part Number)
 * Zero or more [**classes**]
 ## Features
