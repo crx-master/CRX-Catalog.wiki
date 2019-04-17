@@ -1,6 +1,7 @@
 The CRX-Catalog is composed by products. A product can be a good and/or service that are available for retail sale.
 
 ## Common attributes
+* A unique ID (long integer)
 * [**Type**](Product_Types) relationship (mandatory)
 * [**Brand**](Brands) (mandatory, "no brand/generic" if is the case)
 * **Product variants**
@@ -13,3 +14,4 @@ The CRX-Catalog is composed by products. A product can be a good and/or service 
 * Audit trail
 * Function to make a product copy (bring all attributes and ask first for unique values like GTIN and MPN)
 * Disable a product (no deletion, set a disable date/time)
+* [Product name/description generator](Product-Name-Generator) Use templates and product attributes to automatically generate product name and descriptions for integration with other systems.
