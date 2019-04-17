@@ -1,8 +1,10 @@
-# Welcome
+# Welcome to CRX-Catalog Platform
 
-CRX-Catalog Platform Wiki is the place where we lay out the roadmap of our platform software project, show the current status, and document it better, together.
+This is the CRX-Catalog Platform _Wiki_. This is the place where we lay out the project roadmap, show the current status, and document it better, together.
 
 ***
+## CRX-Catalog Platform Mission
+
 
 ## What is the CRX-Catalog Platform?
 
