@@ -8,13 +8,13 @@ This is the CRX-Catalog Platform _Wiki_. This is the place where we lay out the 
 
 To organize products data from markets around the world and make it universally accessible and useful.
 
-## How do we pretend to fulfill our mission?
+## How will we fulfill our mission?
 
 We are building CRX-Catalog as a new product data platform from scratch.
 
-The platform will be propelled by 11 years of e-commerce experience from the initial designers, but developers from all over the world are welcome to join us to help us design and implement the ever improving platform features.
+The platform will be propelled by 11 years of e-commerce experience from the initial designers, but developers from all over the world are welcome to join and help us design and implement the ever evolving platform features.
 
-CRX-Catalog is a platform used for publishing, managing, classifying and consuming large amounts of product specifications and images, while being able to keep track of an individual product's life cycle in a specific market, to compare products, to understand products relationships between them, brands, local and Internet retailers, international classifications, and consumers.
+Basically, CRX-Catalog is a platform used for publishing, managing, classifying and consuming large amounts of product specifications and images, while being able to keep track of an individual product's life cycle in a specific market, to compare products, to understand products relationships between them, brands, local and Internet retailers, international classifications, and consumers.
 
 All very handy for e-commerce and other projects alike.
 
