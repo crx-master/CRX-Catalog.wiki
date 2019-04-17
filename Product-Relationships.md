@@ -1,4 +1,3 @@
-# Product Relationships
 * Flexible relationship localized descriptions
 	* Cross-sell and up-sell
 	* Substitutes
