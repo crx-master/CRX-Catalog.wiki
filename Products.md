@@ -4,7 +4,7 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 * Unique CRX-Catalog **ID** 
 	* Randomically generated
 	* Not editable
-	* ID is a 32-bit unsigned integer, ranging from 0 to 4,294,967,295
+	* ID is a 32-bit unsigned integer, ranging from 0 to `4,294,967,295`
 	* Also, it can be represented by a case insensitive, up 7 chars long, easy to type string 
 * A [**type**](Product_Types) relationship (mandatory)
 * A [**trademark**](Brands) relationship (mandatory, "no brand/generic" if is the case)
