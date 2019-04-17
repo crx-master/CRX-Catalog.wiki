@@ -14,7 +14,8 @@ The CRX-Catalog is composed by products. A product can be a good or a service th
 	* **MSRP** (Manufacturer's Suggested Retail Price)
  	* GS1 **GTIN** (Global Trade Item Number)
 	* **MPN** (Manufacturer Part Number)
-* Zero or more [**classes**]
+* Zero or more [**classes**](Product_Classes) relationships
+* Zero or more [**relationships with other products**](Product_Relationships)
 ## Features
 * Audit trail
 * Function to make a product copy (bring all attributes and ask first for unique values like GTIN and MPN)
